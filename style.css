@@ -135,3 +135,6 @@ body{font-size:16px}
 .pat th,.pat td{padding:12px 6px;font-size:15px}
 .papers figure{width:50%}
 }
+.ask{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:28px 40px;margin-top:20px}
+.ask .tel{white-space:nowrap;font-size:clamp(26px,2.7vw,36px)}
+@media(max-width:900px){.ask{grid-template-columns:minmax(0,1fr)}}
