@@ -3,7 +3,7 @@
 빌드 과정이 없는 정적 홈페이지입니다. `index.html`을 브라우저로 열면 바로 보이고, 폴더 전체를 웹호스팅에 올리면 운영할 수 있습니다.
 
 - `index.html`: 첫 화면, 누수 방지 구조, 제품, 시공·시험, 특허·인증, 회사소개, 문의
-- `assets/video/`: 판매제품 4종 소개 영상(1080×1920, 한국어 AI 나레이션·자막)과 표지 이미지
+- `assets/video/`: 주력상품 5종 소개 영상(1080×1920, 한국어 AI 나레이션·자막)과 표지 이미지
 - `style.css`, `site.js`, `assets/img/`
 
 ## 내용의 근거 자료 (Google Drive)
@@ -15,8 +15,9 @@
 
 ## 주식회사 DPS 홈페이지 (`dps/`)
 
-- `dps/index.html`, `dps/style.css`: 한 페이지 홈페이지. 대표상품은 오픈형, 점프형, 보일러 수전함
+- `dps/index.html`, `dps/style.css`: 한 페이지 홈페이지. 대표상품은 오픈수전함, 점프형·보일러·조립식 공동주택 오픈수전함
 - `dps/img/`: DPS CI 로고(2026-12-24 "DPS 로고"의 CI 가로형, 가운데 P는 흰색)와 제품, 시공 사진
-- `dps/video/`: 대표상품 3종 소개 영상과 표지 이미지
-- `dps/docs/dps-products.pdf`: 영상 3편의 장면과 문구로 만든 A4 5쪽 제품 소개 자료
+- `dps/video/`: 대표상품 4종 소개 영상과 표지 이미지
+- `dps/docs/dps-products.pdf`: 영상 4편의 장면과 문구로 만든 A4 6쪽 제품 소개 자료
+- `dps/docs/dps-catalog.pdf`: 대성하이백 카탈로그를 DPS 사명·로고로 바꾼 16쪽 카탈로그
 - 제품 내용은 대성하이백 카탈로그, 회사 정보는 노션 "DAESUNGHVAC ON BOARDING" 기준
