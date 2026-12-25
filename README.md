@@ -16,6 +16,7 @@
 ## 주식회사 DPS 홈페이지 (`dps/`)
 
 - `dps/index.html`, `dps/style.css`: 한 페이지 홈페이지. 대표상품은 오픈형, 점프형, 보일러 수전함
-- `dps/img/`: DPS CI 로고(2026-12-24 "DPS 로고"의 CI 가로형)와 제품, 시공 사진
+- `dps/img/`: DPS CI 로고(2026-12-24 "DPS 로고"의 CI 가로형, 가운데 P는 흰색)와 제품, 시공 사진
 - `dps/video/`: 대표상품 3종 소개 영상과 표지 이미지
+- `dps/docs/dps-products.pdf`: 영상 3편의 장면과 문구로 만든 A4 5쪽 제품 소개 자료
 - 제품 내용은 대성하이백 카탈로그, 회사 정보는 노션 "DAESUNGHVAC ON BOARDING" 기준
