@@ -64,3 +64,4 @@ header .wrap{flex-wrap:wrap;gap:0 16px;padding-top:12px}nav{order:3;width:100%;j
 body{font-size:16px}.logo img{width:86px}.logo b{font-size:16px}.logo{gap:10px}.call{font-size:14px;padding:0 12px}
 thead{display:none}tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}tbody th,td{display:block;width:auto;border:0;padding:4px 0}tbody th{font-size:19px}td::before{content:attr(data-l);display:block;font-size:14px;font-weight:600;color:var(--mid)}td:last-child::before{color:var(--blue)}
 }
+@media(max-width:389px){header .logo img{width:70px}header .logo{gap:8px}header .wrap{column-gap:8px}.call{padding:0 9px}}
