@@ -59,6 +59,9 @@ section{padding:clamp(64px,8vw,112px) 0}
 .pic img{width:100%;border-radius:6px}
 .pic figcaption{margin-top:8px}
 .item>div p{margin:12px 0 18px;color:var(--mid)}
+.item.film,.item.film:nth-child(even){grid-template-columns:320px minmax(0,1fr)}
+.film video{width:100%;height:auto;aspect-ratio:9/16;border-radius:6px;background:var(--deep)}
+.film img{width:100%;max-height:300px;object-fit:cover;border-radius:6px;margin-bottom:28px}
 .item ul{list-style:none;display:grid;gap:12px}
 .item li{padding-left:20px;position:relative}
 .item li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--green)}
@@ -84,15 +87,6 @@ tbody th{font-weight:600}
 .shots img{width:100%;aspect-ratio:326/252;object-fit:cover;border-radius:4px}
 .shots+h3{margin-top:32px}
 
-.score{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,88px)}
-.big{font-size:clamp(46px,6vw,76px);font-weight:700;line-height:1.1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.big small{font-size:.38em;letter-spacing:0;margin-left:.15em}
-.score .big+p{margin:2px 0 26px;color:var(--mid)}
-.bars{list-style:none;display:grid;gap:12px}
-.bars li{display:grid;grid-template-columns:6.2em minmax(0,1fr) 8.2em;gap:14px;align-items:center;font-size:16px}
-.bars i{display:block;height:22px;background:var(--green);border-radius:0 3px 3px 0}
-.bars b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
-
 .certs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,72px);align-items:start}
 .papers{display:flex;gap:20px}
 .papers figure{width:190px}
@@ -110,7 +104,7 @@ tbody th{font-weight:600}
 .films{list-style:none;border-top:1px solid var(--line)}
 .films a{display:block;padding:16px 0;border-bottom:1px solid var(--line);font-weight:500;text-underline-offset:5px}
 
-.ask{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);margin-top:40px}
+.ask{margin-top:40px}
 .ask>div{border-top:2px solid #5e8f75;padding-top:20px}
 .tel{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1.35;text-decoration:none;font-variant-numeric:tabular-nums}
 .tel:hover{text-decoration:underline;text-underline-offset:8px}
@@ -119,18 +113,14 @@ tbody th{font-weight:600}
 footer{background:#072a1a;color:#c5dccf;font-size:15px;padding:40px 0}
 footer img{height:44px;width:auto;margin-bottom:18px}
 
-.tools{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:24px;align-items:end}
-.tools label{display:grid;gap:6px;font-weight:600;font-size:15px}
-.tools input,.tools select{height:50px;min-width:240px;padding:0 14px;font:inherit;font-size:16px;border:1px solid #8b9c92;border-radius:4px;background:#fff;color:var(--ink)}
-.tools output{margin-left:auto;font-weight:600}
-
 @media(max-width:900px){
 .menu{display:none;position:absolute;inset:72px 0 auto;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 20px;flex-direction:column;gap:0}
 .menu.open{display:flex}.menu a{padding:13px 0;font-size:18px}
 .burger{display:block;height:44px;padding:0 16px;font:inherit;font-weight:600;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:4px}
 .hero .wrap{display:block;height:auto}.say .btns{position:static}.box .tag{display:none}.say{width:auto;background:#fff;padding-bottom:28px}
 .box{width:112%;margin-left:4%}
-.leak,.item,.item:nth-child(even),.score,.certs,.firm,.ask{grid-template-columns:minmax(0,1fr)}
+.leak,.item,.item:nth-child(even),.certs,.firm{grid-template-columns:minmax(0,1fr)}
+.item.film,.item.film:nth-child(even){grid-template-columns:minmax(0,1fr)}.film video{max-width:340px;margin-inline:auto}.film img{display:none}
 .item:nth-child(even) .pic{order:0}
 .steps{grid-template-columns:1fr 1fr}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
@@ -143,9 +133,5 @@ body{font-size:16px}
 .cmp tbody th{font-size:18px}
 .cmp td::before,.pat td[data-l]::before{content:attr(data-l) " ";display:block;font-size:14px;font-weight:600;color:var(--mid)}
 .pat th,.pat td{padding:12px 6px;font-size:15px}
-.bars li{grid-template-columns:5.2em minmax(0,1fr) 6.2em;gap:10px;font-size:15px}
 .papers figure{width:50%}
-.tools label,.tools input,.tools select{width:100%}
-.list th,.list td{padding:11px 5px;font-size:14px}
-.list th:first-child,.list td:first-child{display:none}
 }
