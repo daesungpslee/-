@@ -87,14 +87,6 @@ tbody th{font-weight:600}
 .shots img{width:100%;aspect-ratio:326/252;object-fit:cover;border-radius:4px}
 .shots+h3{margin-top:32px}
 
-.certs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,72px);align-items:start}
-.papers{display:flex;gap:20px}
-.papers figure{width:190px}
-.papers img{border:1px solid var(--line);width:100%}
-.papers figcaption{margin-top:8px}
-.state{font-weight:600;white-space:nowrap}
-.state.on{color:var(--green)}
-.state.off{color:#a3271f}
 
 .firm{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px)}
 .firm p+p{margin-top:16px}
@@ -119,7 +111,7 @@ footer img{height:44px;width:auto;margin-bottom:18px}
 .burger{display:block;height:44px;padding:0 16px;font:inherit;font-weight:600;background:#fff;color:var(--green);border:2px solid var(--green);border-radius:4px}
 .hero .wrap{display:block;height:auto}.say .btns{position:static}.box .tag{display:none}.say{width:auto;background:#fff;padding-bottom:28px}
 .box{width:112%;margin-left:4%}
-.leak,.item,.item:nth-child(even),.certs,.firm{grid-template-columns:minmax(0,1fr)}
+.leak,.item,.item:nth-child(even),.firm{grid-template-columns:minmax(0,1fr)}
 .item.film,.item.film:nth-child(even){grid-template-columns:minmax(0,1fr)}.film video{max-width:340px;margin-inline:auto}.film img{display:none}
 .item:nth-child(even) .pic{order:0}
 .steps{grid-template-columns:1fr 1fr}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -131,9 +123,7 @@ body{font-size:16px}
 .cmp thead{display:none}.cmp tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
 .cmp th,.cmp td{display:block;border:0;padding:8px 12px}
 .cmp tbody th{font-size:18px}
-.cmp td::before,.pat td[data-l]::before{content:attr(data-l) " ";display:block;font-size:14px;font-weight:600;color:var(--mid)}
-.pat th,.pat td{padding:12px 6px;font-size:15px}
-.papers figure{width:50%}
+.cmp td::before{content:attr(data-l) " ";display:block;font-size:14px;font-weight:600;color:var(--mid)}
 }
 .ask{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:28px 40px;margin-top:20px}
 .ask .tel{white-space:nowrap;font-size:clamp(26px,2.7vw,36px)}
